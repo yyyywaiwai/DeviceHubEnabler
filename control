@@ -1,0 +1,9 @@
+Package: com.yyyywaiwai.devicehubenabler
+Name: DeviceHubEnabler
+Version: 1.0
+Architecture: iphoneos-arm64
+Description: Enables DeviceHub screen viewing on iOS 17 through 26.
+Maintainer: yyyywaiwai
+Author: yyyywaiwai
+Section: Tweaks
+Depends: mobilesubstrate, firmware (>= 17.0), firmware (<< 27.0)
