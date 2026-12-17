@@ -25,7 +25,12 @@ DeviceHubEnabler は Developer Disk Image (DDI) 側の画面共有デーモン `
 
 ## インストールと使い方
 
-rootless 用の `.deb` パッケージ（`com.yyyywaiwai.devicehubenabler_{version}_iphoneos-arm64.deb`）を端末へ転送し、`dpkg -i` でインストールします。Sileo や Zebra に [yyyywaiwai Repo](https://repo.yyyywaiwai.com/) を追加して、端末からインストールすることもできます。
+Sileo か Zebra にリポジトリ `https://repo.yyyywaiwai.com/` を追加し、そこから DeviceHubEnabler をインストールします。
+
+- 端末で [repo.yyyywaiwai.com](https://repo.yyyywaiwai.com/) を開き、「Sileo に追加」をタップします。Zebra を使う場合は、右の ▼ から「Zebra に追加」を選びます。
+- または、Sileo か Zebra の「ソース」タブで「+」をタップし、`https://repo.yyyywaiwai.com/` を入力します。
+
+rootless 用の `.deb` パッケージ（`com.yyyywaiwai.devicehubenabler_{version}_iphoneos-arm64.deb`）を端末へ転送し、`dpkg -i` でインストールすることもできます。
 
 ## 削除
 

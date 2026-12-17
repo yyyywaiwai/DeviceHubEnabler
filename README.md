@@ -27,7 +27,12 @@ If the OS major version is outside `17`–`26` or a DDI update removes or rename
 
 ## Installation and Usage
 
-Transfer the rootless `.deb` package (`com.yyyywaiwai.devicehubenabler_{version}_iphoneos-arm64.deb`) to your device and install it with `dpkg -i`. You can also add [yyyywaiwai Repo](https://repo.yyyywaiwai.com/) to Sileo or Zebra and install it on the device.
+Add the repository `https://repo.yyyywaiwai.com/` to Sileo or Zebra and install DeviceHubEnabler from it:
+
+- On the device, open [repo.yyyywaiwai.com](https://repo.yyyywaiwai.com/) and tap **Add to Sileo**. For Zebra, choose **Add to Zebra** from the ▼ next to it.
+- Or open the Sources tab in Sileo or Zebra, tap **+** and enter `https://repo.yyyywaiwai.com/`.
+
+You can also transfer the rootless `.deb` package (`com.yyyywaiwai.devicehubenabler_{version}_iphoneos-arm64.deb`) to your device and install it with `dpkg -i`.
 
 ## Removal
 
