@@ -25,7 +25,7 @@ DeviceHubEnabler は Developer Disk Image (DDI) 側の画面共有デーモン `
 
 ## インストールと使い方
 
-rootless 用の `.deb` パッケージ（`com.yyyywaiwai.devicehubenabler_{version}_iphoneos-arm64.deb`）を端末へ転送し、`dpkg -i` でインストールします。
+rootless 用の `.deb` パッケージ（`com.yyyywaiwai.devicehubenabler_{version}_iphoneos-arm64.deb`）を端末へ転送し、`dpkg -i` でインストールします。Sileo や Zebra に [yyyywaiwai Repo](https://repo.yyyywaiwai.com/) を追加して、端末からインストールすることもできます。
 
 ## 削除
 
@@ -44,6 +44,8 @@ Theos 環境で次のようにビルドすると、`packages/com.yyyywaiwai.devi
 make clean
 make package FINALPACKAGE=1
 ```
+
+`v{version}` のタグを push すると、GitHub Actions がパッケージをビルドしてリリースに添付し、yyyywaiwai Repo に公開します。
 
 使用する DDI に必要な Swift シンボルが `arm64` と `arm64e` の両方で揃っているかは、付属スクリプトで確認できます。
 

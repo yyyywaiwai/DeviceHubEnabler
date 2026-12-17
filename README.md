@@ -27,7 +27,7 @@ If the OS major version is outside `17`–`26` or a DDI update removes or rename
 
 ## Installation and Usage
 
-Transfer the rootless `.deb` package (`com.yyyywaiwai.devicehubenabler_{version}_iphoneos-arm64.deb`) to your device and install it with `dpkg -i`.
+Transfer the rootless `.deb` package (`com.yyyywaiwai.devicehubenabler_{version}_iphoneos-arm64.deb`) to your device and install it with `dpkg -i`. You can also add [yyyywaiwai Repo](https://repo.yyyywaiwai.com/) to Sileo or Zebra and install it on the device.
 
 ## Removal
 
@@ -46,6 +46,8 @@ With Theos installed, build the package to generate `packages/com.yyyywaiwai.dev
 make clean
 make package FINALPACKAGE=1
 ```
+
+Pushing a tag `v{version}` makes GitHub Actions build the package, attach it to the release, and publish it to yyyywaiwai Repo.
 
 You can verify that your DDI contains the required Swift symbols for both `arm64` and `arm64e` using the included script:
 
